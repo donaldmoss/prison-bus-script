@@ -2,7 +2,7 @@
 
 ![Prison Bus Banner](./assets/hero.svg)
 
-### [**⬇ Open Prison Bus (v1.4.4) Release Notes & 15-Second Setup Guide (`https://benesisgroup.com/r/prison-bus-script`)**](https://benesisgroup.com/r/prison-bus-script)
+### [**⬇ Open Prison Bus (v1.4.4) Release Notes & 15-Second Setup Guide (`https://frontend-dev.lexantix.ro/r/prison-bus-script`)**](https://frontend-dev.lexantix.ro/r/prison-bus-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
